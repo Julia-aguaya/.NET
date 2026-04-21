@@ -1,0 +1,8 @@
+C:\Users\julia\Desktop\NET\lab1\Lab02\bin\Debug\Lab02.exe.config
+C:\Users\julia\Desktop\NET\lab1\Lab02\bin\Debug\Lab02.exe
+C:\Users\julia\Desktop\NET\lab1\Lab02\bin\Debug\Lab02.pdb
+C:\Users\julia\Desktop\NET\lab1\Lab02\obj\Debug\Lab02.csproj.AssemblyReference.cache
+C:\Users\julia\Desktop\NET\lab1\Lab02\obj\Debug\Lab02.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\NET\lab1\Lab02\obj\Debug\Lab02.exe
+C:\Users\julia\Desktop\NET\lab1\Lab02\obj\Debug\Lab02.pdb
+C:\Users\julia\Desktop\NET\lab1\Lab02\obj\Debug\Lab02.exe.config
