@@ -1,0 +1,15 @@
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.AssemblyInfo.cs
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.sourcelink.json
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\bin\Debug\net8.0\Decision.exe
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\bin\Debug\net8.0\Decision.deps.json
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\bin\Debug\net8.0\Decision.runtimeconfig.json
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\bin\Debug\net8.0\Decision.dll
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\bin\Debug\net8.0\Decision.pdb
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.dll
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\refint\Decision.dll
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.pdb
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\Decision.genruntimeconfig.cache
+C:\Users\julia\Desktop\NET\Unidad 2\Capitulo 1\Lab01\Decision\obj\Debug\net8.0\ref\Decision.dll
