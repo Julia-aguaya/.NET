@@ -1,0 +1,15 @@
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\bin\Debug\net8.0\9.exe
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\bin\Debug\net8.0\9.deps.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\bin\Debug\net8.0\9.runtimeconfig.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\bin\Debug\net8.0\9.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\bin\Debug\net8.0\9.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.AssemblyInfoInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.AssemblyInfo.cs
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.csproj.CoreCompileInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.sourcelink.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\refint\9.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\9.genruntimeconfig.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 1\Lab01.ParaPensar\9\obj\Debug\net8.0\ref\9.dll

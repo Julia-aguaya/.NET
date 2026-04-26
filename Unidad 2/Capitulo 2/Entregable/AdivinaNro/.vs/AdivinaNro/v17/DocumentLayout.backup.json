@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 2\\adivinanro\\adivinanro\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|solutionrelative:adivinanro\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 2\\adivinanro\\adivinanro\\jugadaconayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|solutionrelative:adivinanro\\jugadaconayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 2\\adivinanro\\adivinanro\\jugada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|solutionrelative:adivinanro\\jugada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 2\\adivinanro\\adivinanro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|solutionrelative:adivinanro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 2\\adivinanro\\adivinanro\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{B31D3B1D-FFAA-4D2E-A3C0-FEEF2A20C7F4}|AdivinaNro\\AdivinaNro.csproj|solutionrelative:adivinanro\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JugadaConAyuda.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\JugadaConAyuda.cs",
+              "RelativeDocumentMoniker": "AdivinaNro\\JugadaConAyuda.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\JugadaConAyuda.cs",
+              "RelativeToolTip": "AdivinaNro\\JugadaConAyuda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T23:27:26.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "AdivinaNro\\ClassDiagram1.cd",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\ClassDiagram1.cd",
+              "RelativeToolTip": "AdivinaNro\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-04-25T21:41:52.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Juego.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Juego.cs",
+              "RelativeDocumentMoniker": "AdivinaNro\\Juego.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Juego.cs",
+              "RelativeToolTip": "AdivinaNro\\Juego.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:57:53.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Jugada.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Jugada.cs",
+              "RelativeDocumentMoniker": "AdivinaNro\\Jugada.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Jugada.cs",
+              "RelativeToolTip": "AdivinaNro\\Jugada.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:57:43.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Program.cs",
+              "RelativeDocumentMoniker": "AdivinaNro\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 2\\AdivinaNro\\AdivinaNro\\Program.cs",
+              "RelativeToolTip": "AdivinaNro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:56:49.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

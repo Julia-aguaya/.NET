@@ -1,0 +1,15 @@
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\bin\Debug\net8.0\AdivinaNro.exe
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\bin\Debug\net8.0\AdivinaNro.deps.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\bin\Debug\net8.0\AdivinaNro.runtimeconfig.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\bin\Debug\net8.0\AdivinaNro.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\bin\Debug\net8.0\AdivinaNro.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.AssemblyInfoInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.AssemblyInfo.cs
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.csproj.CoreCompileInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.sourcelink.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\refint\AdivinaNro.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\AdivinaNro.genruntimeconfig.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\AdivinaNro\AdivinaNro\obj\Debug\net8.0\ref\AdivinaNro.dll

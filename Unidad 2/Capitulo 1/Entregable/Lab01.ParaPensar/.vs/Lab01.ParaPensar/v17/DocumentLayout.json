@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC271D8E-6135-49E8-B901-63A5FDA7C96D}|9\\9.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC271D8E-6135-49E8-B901-63A5FDA7C96D}|9\\9.csproj|solutionrelative:9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F40C6-E727-4E18-A31D-B088A49AB0E0}|8\\8.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F40C6-E727-4E18-A31D-B088A49AB0E0}|8\\8.csproj|solutionrelative:8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9235353E-B2E1-45DD-B775-9215264E4B4A}|7\\7.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9235353E-B2E1-45DD-B775-9215264E4B4A}|7\\7.csproj|solutionrelative:7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7346FA2B-C3BE-4609-8CFF-6C01B3DC6EDB}|6\\6.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7346FA2B-C3BE-4609-8CFF-6C01B3DC6EDB}|6\\6.csproj|solutionrelative:6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC43FA69-C2C1-4A13-BA6C-D0BD966F886C}|5\\5.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC43FA69-C2C1-4A13-BA6C-D0BD966F886C}|5\\5.csproj|solutionrelative:5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B2198-672E-4C66-A47D-D6A1CA8C2CA4}|4\\4.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B2198-672E-4C66-A47D-D6A1CA8C2CA4}|4\\4.csproj|solutionrelative:4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F1D40AF-42DE-4699-87B7-95300BC33C5F}|3\\3.csproj|d:\\escritorio\\net\\.net\\unidad 2\\capitulo 1\\lab01.parapensar\\3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F1D40AF-42DE-4699-87B7-95300BC33C5F}|3\\3.csproj|solutionrelative:3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\9\\Program.cs",
+              "RelativeDocumentMoniker": "9\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\9\\Program.cs",
+              "RelativeToolTip": "9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:38:07.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\8\\Program.cs",
+              "RelativeDocumentMoniker": "8\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\8\\Program.cs",
+              "RelativeToolTip": "8\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:36:44.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\7\\Program.cs",
+              "RelativeDocumentMoniker": "7\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\7\\Program.cs",
+              "RelativeToolTip": "7\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:35:24.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\6\\Program.cs",
+              "RelativeDocumentMoniker": "6\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\6\\Program.cs",
+              "RelativeToolTip": "6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:31:45.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\5\\Program.cs",
+              "RelativeDocumentMoniker": "5\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\5\\Program.cs",
+              "RelativeToolTip": "5\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:27:36.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\4\\Program.cs",
+              "RelativeDocumentMoniker": "4\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\4\\Program.cs",
+              "RelativeToolTip": "4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:25:01.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\3\\Program.cs",
+              "RelativeDocumentMoniker": "3\\Program.cs",
+              "ToolTip": "D:\\Escritorio\\NET\\.NET\\Unidad 2\\Capitulo 1\\Lab01.ParaPensar\\3\\Program.cs",
+              "RelativeToolTip": "3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:55:47.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\bin\Debug\net8.0\Clases.deps.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\bin\Debug\net8.0\Clases.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\bin\Debug\net8.0\Clases.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.AssemblyInfoInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.AssemblyInfo.cs
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.csproj.CoreCompileInputs.cache
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.sourcelink.json
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\refint\Clases.dll
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\Clases.pdb
+D:\Escritorio\NET\.NET\Unidad 2\Capitulo 2\LabClases2\Clases\obj\Debug\net8.0\ref\Clases.dll
